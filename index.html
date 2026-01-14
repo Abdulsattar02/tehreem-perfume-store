@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tehreem's Perfumes - Luxury Fragrances</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-b from-slate-50 to-white">
+    <!-- Navigation Header -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top bg-white shadow-sm border-bottom border-gray-200">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <span class="text-3xl">✨</span>
+                <span style="color: #6B4C96; font-size: 1.5rem;">Tehreem's Perfumes</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="cart.html">
+                            🛒 Cart
+                            <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill" style="background-color: #DAA520; display: none;">
+                                0
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider position-relative overflow-hidden" style="height: 600px;">
+        <div id="heroCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="public/luxury-perfume-hero-banner.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Premium Perfumes">
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 bg-dark/40">
+                        <h1 class="display-3 fw-bold text-white mb-4 slide-up">Discover Luxury Fragrances</h1>
+                        <p class="lead text-white mb-4">Authentic premium perfumes for discerning tastes</p>
+                        <a href="products.html" class="btn btn-lg" style="background-color: #DAA520; color: #000;">Shop Now →</a>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="public/new-perfume-collection-elegant.jpg" class="d-block w-100 h-100 object-fit-cover" alt="New Collection">
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 bg-dark/40">
+                        <h1 class="display-3 fw-bold text-white mb-4 slide-up">Exclusive Collection</h1>
+                        <p class="lead text-white mb-4">New arrivals from around the world</p>
+                        <a href="products.html" class="btn btn-lg" style="background-color: #DAA520; color: #000;">Explore →</a>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="public/signature-perfume-bottle-luxury.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Signature Collection">
+                    <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 bg-dark/40">
+                        <h1 class="display-3 fw-bold text-white mb-4 slide-up">Signature Fragrances</h1>
+                        <p class="lead text-white mb-4">Find your perfect scent today</p>
+                        <a href="products.html" class="btn btn-lg" style="background-color: #DAA520; color: #000;">Discover →</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="py-20 bg-gray-50">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge mb-3" style="background-color: #DAA520; color: #000;">Collections</span>
+                <h2 class="display-4 fw-bold mb-4">Discover Our Collections</h2>
+                <p class="lead text-muted">Explore our curated selection of premium fragrances</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm hover-lift transition">
+                        <div class="card-body text-center py-5">
+                            <div class="display-1 mb-3">🌸</div>
+                            <h5 class="card-title fw-bold">Floral</h5>
+                            <p class="text-muted">Elegant & Fresh</p>
+                            <a href="products.html?type=floral" class="btn btn-sm btn-outline-primary">View</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm hover-lift transition">
+                        <div class="card-body text-center py-5">
+                            <div class="display-1 mb-3">🌿</div>
+                            <h5 class="card-title fw-bold">Fresh</h5>
+                            <p class="text-muted">Crisp & Citrus</p>
+                            <a href="products.html?type=fresh" class="btn btn-sm btn-outline-primary">View</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm hover-lift transition">
+                        <div class="card-body text-center py-5">
+                            <div class="display-1 mb-3">✨</div>
+                            <h5 class="card-title fw-bold">Oriental</h5>
+                            <p class="text-muted">Warm & Spicy</p>
+                            <a href="products.html?type=oriental" class="btn btn-sm btn-outline-primary">View</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm hover-lift transition">
+                        <div class="card-body text-center py-5">
+                            <div class="display-1 mb-3">🌳</div>
+                            <h5 class="card-title fw-bold">Woody</h5>
+                            <p class="text-muted">Bold & Rich</p>
+                            <a href="products.html?type=woody" class="btn btn-sm btn-outline-primary">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="py-20">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge mb-3" style="background-color: #DAA520; color: #000;">Best Sellers</span>
+                <h2 class="display-4 fw-bold mb-4">Most Loved Fragrances</h2>
+                <p class="lead text-muted">Handpicked fragrances loved by thousands</p>
+            </div>
+            <div id="best-sellers" class="row g-4">
+                <!-- Products will be loaded here via JavaScript -->
+            </div>
+            <div class="text-center mt-5">
+                <a href="products.html" class="btn btn-lg" style="background-color: #6B4C96; color: white;">View All Products →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="py-20" style="background: linear-gradient(135deg, rgba(107, 76, 150, 0.05) 0%, rgba(218, 165, 32, 0.05) 100%);">
+        <div class="container">
+            <div class="row g-5 text-center">
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <div class="mb-4">
+                            <span class="display-4">🏆</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Premium Quality</h5>
+                        <p class="text-muted">100% authentic fragrances from the world's finest brands</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <div class="mb-4">
+                            <span class="display-4">🚚</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Fast Shipping</h5>
+                        <p class="text-muted">Secure packaging and fast delivery to your doorstep</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <div class="mb-4">
+                            <span class="display-4">🛡️</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Secure Payment</h5>
+                        <p class="text-muted">Protected transactions and 100% satisfaction guaranteed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-20 bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 text-center">
+                    <h3 class="display-5 fw-bold mb-4">Join Our Community</h3>
+                    <p class="lead mb-5 text-muted">Get exclusive offers and be the first to know about new collections</p>
+                    <div class="input-group input-group-lg">
+                        <input type="email" class="form-control border-2" placeholder="Enter your email">
+                        <button class="btn fw-bold" style="background-color: #DAA520; color: #000;">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 mt-5" style="background: linear-gradient(135deg, #6B4C96 0%, #4A3370 100%); color: white;">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <!-- Company Info -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="mb-4">
+                        <h5 class="fw-bold text-white mb-4 d-flex align-items-center gap-2">
+                            <span class="text-warning">✨</span> Tehreem's Perfumes
+                        </h5>
+                        <p class="text-light small opacity-75 mb-4">Discover the world's finest luxury fragrances. Premium quality, authentic scents, and exceptional customer service.</p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-warning text-decoration-none hover-scale">f</a>
+                            <a href="#" class="text-warning text-decoration-none hover-scale">𝕏</a>
+                            <a href="#" class="text-warning text-decoration-none hover-scale">📷</a>
+                            <a href="#" class="text-warning text-decoration-none hover-scale">in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-4 text-uppercase text-warning">Quick Links</h6>
+                    <ul class="list-unstyled space-y-2">
+                        <li><a href="index.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Home</a></li>
+                        <li><a href="products.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Shop</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Contact</a></li>
+                        <li><a href="cart.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Shopping Cart</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-4 text-uppercase text-warning">Customer Service</h6>
+                    <ul class="list-unstyled space-y-2">
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Track Order</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Returns & Exchanges</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Shipping Info</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">FAQ</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Size Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-4 text-uppercase text-warning">Contact Info</h6>
+                    <div class="space-y-3">
+                        <p class="text-light opacity-75 small mb-2">
+                            <span class="text-warning me-2">📍</span>
+                            123 Luxury Lane, Dubai, UAE
+                        </p>
+                        <p class="text-light opacity-75 small mb-2">
+                            <span class="text-warning me-2">📞</span>
+                            +971 4 XXX XXXX
+                        </p>
+                        <p class="text-light opacity-75 small mb-2">
+                            <span class="text-warning me-2">✉️</span>
+                            contact@tehreemperfumes.com
+                        </p>
+                        <p class="text-light opacity-75 small">
+                            <span class="text-warning me-2">⏰</span>
+                            Mon-Fri: 9AM-6PM GST
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <hr class="opacity-25 my-4">
+
+            <!-- Bottom Footer -->
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-light opacity-75 small mb-0">
+                        &copy; 2026 Tehreem's Perfumes. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex gap-3 justify-content-md-end flex-wrap">
+                        <a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition small">Privacy Policy</a>
+                        <a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition small">Terms & Conditions</a>
+                        <a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition small">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>

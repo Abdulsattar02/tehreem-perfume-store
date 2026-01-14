@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Tehreem's Perfumes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-b from-slate-50 to-white">
+    <!-- Navigation Header -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top bg-white shadow-sm border-bottom border-gray-200">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <span class="text-3xl">✨</span>
+                <span style="color: #6B4C96; font-size: 1.5rem;">Tehreem's Perfumes</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="cart.html">
+                            🛒 Cart
+                            <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill" style="background-color: #DAA520; display: none;">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="py-20">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold mb-4">Get In Touch</h1>
+                <p class="lead text-muted">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+
+            <div class="row g-5">
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm p-5">
+                        <form id="contactForm">
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">First Name</label>
+                                    <input type="text" class="form-control form-control-lg" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Last Name</label>
+                                    <input type="text" class="form-control form-control-lg" id="lastName" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Email Address</label>
+                                <input type="email" class="form-control form-control-lg" id="email" required>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Phone Number</label>
+                                <input type="tel" class="form-control form-control-lg" id="phone">
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Subject</label>
+                                <select class="form-select form-select-lg" id="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="order">Order Related</option>
+                                    <option value="product">Product Question</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Message</label>
+                                <textarea class="form-control" id="message" rows="6" required placeholder="Tell us about your inquiry..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-lg w-100 fw-bold text-white" style="background-color: #6B4C96;">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <!-- Office Address -->
+                    <div class="card border-0 shadow-sm p-4 mb-4">
+                        <div class="mb-3">
+                            <span class="display-6 text-warning">📍</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">Our Office</h5>
+                        <p class="text-muted small">123 Luxury Lane<br>Dubai, UAE 12345</p>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="card border-0 shadow-sm p-4 mb-4">
+                        <div class="mb-3">
+                            <span class="display-6 text-warning">📞</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">Phone</h5>
+                        <p class="text-muted small">+971 4 XXX XXXX<br><span class="text-muted small">Mon-Fri: 9AM-6PM GST</span></p>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="card border-0 shadow-sm p-4 mb-4">
+                        <div class="mb-3">
+                            <span class="display-6 text-warning">✉️</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">Email</h5>
+                        <p class="text-muted small"><a href="mailto:contact@tehreemperfumes.com" class="text-decoration-none" style="color: #6B4C96;">contact@tehreemperfumes.com</a></p>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="card border-0 shadow-sm p-4">
+                        <div class="mb-3">
+                            <span class="display-6 text-warning">🌐</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Follow Us</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-decoration-none" style="color: #6B4C96; font-size: 1.5rem;">f</a>
+                            <a href="#" class="text-decoration-none" style="color: #6B4C96; font-size: 1.5rem;">𝕏</a>
+                            <a href="#" class="text-decoration-none" style="color: #6B4C96; font-size: 1.5rem;">📷</a>
+                            <a href="#" class="text-decoration-none" style="color: #6B4C96; font-size: 1.5rem;">in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="mt-5">
+                <h2 class="display-5 fw-bold text-center mb-5">Frequently Asked Questions</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm p-4">
+                            <h6 class="fw-bold mb-2">How do I place an order?</h6>
+                            <p class="text-muted small">Browse our products, add items to your cart, and proceed to checkout. Follow the simple steps to complete your purchase.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm p-4">
+                            <h6 class="fw-bold mb-2">What's your shipping policy?</h6>
+                            <p class="text-muted small">We offer fast and secure shipping worldwide. Most orders arrive within 3-5 business days.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm p-4">
+                            <h6 class="fw-bold mb-2">Do you offer returns?</h6>
+                            <p class="text-muted small">Yes! We offer 30-day returns on all products. If you're not satisfied, we'll make it right.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm p-4">
+                            <h6 class="fw-bold mb-2">Are all perfumes authentic?</h6>
+                            <p class="text-muted small">All products are 100% authentic and sourced directly from official distributors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 mt-5" style="background: linear-gradient(135deg, #6B4C96 0%, #4A3370 100%); color: white;">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-3 col-md-6">
+                    <div class="mb-4">
+                        <h5 class="fw-bold text-white mb-4 d-flex align-items-center gap-2">
+                            <span class="text-warning">✨</span> Tehreem's Perfumes
+                        </h5>
+                        <p class="text-light small opacity-75 mb-4">Discover the world's finest luxury fragrances. Premium quality, authentic scents, and exceptional customer service.</p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-warning text-decoration-none hover-scale">f</a>
+                            <a href="#" class="text-warning text-decoration-none hover-scale">𝕏</a>
+                            <a href="#" class="text-warning text-decoration-none hover-scale">📷</a>
+                            <a href="#" class="text-warning text-decoration-none hover-scale">in</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-4 text-uppercase text-warning">Quick Links</h6>
+                    <ul class="list-unstyled space-y-2">
+                        <li><a href="index.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Home</a></li>
+                        <li><a href="products.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Shop</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Contact</a></li>
+                        <li><a href="cart.html" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-4 text-uppercase text-warning">Customer Service</h6>
+                    <ul class="list-unstyled space-y-2">
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Track Order</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Returns & Exchanges</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Shipping Info</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">FAQ</a></li>
+                        <li><a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-4 text-uppercase text-warning">Contact Info</h6>
+                    <div class="space-y-3">
+                        <p class="text-light opacity-75 small mb-2"><span class="text-warning me-2">📍</span>123 Luxury Lane, Dubai, UAE</p>
+                        <p class="text-light opacity-75 small mb-2"><span class="text-warning me-2">📞</span>+971 4 XXX XXXX</p>
+                        <p class="text-light opacity-75 small mb-2"><span class="text-warning me-2">✉️</span>contact@tehreemperfumes.com</p>
+                        <p class="text-light opacity-75 small"><span class="text-warning me-2">⏰</span>Mon-Fri: 9AM-6PM GST</p>
+                    </div>
+                </div>
+            </div>
+            <hr class="opacity-25 my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-light opacity-75 small mb-0">&copy; 2026 Tehreem's Perfumes. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex gap-3 justify-content-md-end flex-wrap">
+                        <a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition small">Privacy Policy</a>
+                        <a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition small">Terms & Conditions</a>
+                        <a href="#" class="text-light text-decoration-none opacity-75 hover-text-warning transition small">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // Contact Form Handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
